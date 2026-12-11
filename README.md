@@ -1,32 +1,65 @@
-# React + TypeScript + Vite
+# Chet Bahadur Oli — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal developer portfolio website for **Chet Bahadur Oli**, a Bachelor of Computer Applications (BCA) graduate from Tribhuvan University, Nepal.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Framework:** React 19 + TypeScript + Vite
+- **Styling:** Tailwind CSS v4
+- **Animations:** Framer Motion (with `prefers-reduced-motion` support)
+- **Icons:** Lucide React + custom vector social icons
+- **Linting:** Oxlint
 
-## React Compiler
+## Sections & Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Hero:** Split-layout introduction with portrait framing, CV download (`public/Chet-Bahadur-Oli-CV.pdf`), and social links.
+- **About Me:** Academic background, practical project overview, manual QA experience at Sisnotech Pvt. Ltd., and networking/FTTH interests.
+- **Technical Skills:** Grouped cards covering Programming, Web Development, Mobile Development, Databases, Software Testing, Development Tools, Design, and Basic Computer skills.
+- **Featured Projects:** Showcases *DocVault*, *News Website with CMS*, and *House Rental Management System* with screenshots and an accessible Project Detail Modal.
+- **Experience & Education:** Vertical timeline separating Work Experience and Tribhuvan University BCA Education.
+- **Areas of Interest & Languages:** Highlighted technical domains and spoken languages (Nepali, English – Intermediate, Hindi).
+- **Contact:** Direct email/phone/social links and a client-side validated contact form that drafts an email via `mailto:`.
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+├── public/
+│   ├── Chet-Bahadur-Oli-CV.pdf
+│   ├── favicon.svg
+│   └── images/               # Profile photo and project screenshots
+└── src/
+    ├── components/
+    │   ├── layout/           # Navbar, Footer
+    │   ├── projects/         # ProjectCard, ProjectThumbnail, ProjectDetailModal
+    │   ├── sections/         # Hero, About, Skills, Projects, Education, Interests, Contact
+    │   └── ui/               # Reusable Button, Card, Badge, SectionHeading, MotionPrimitives
+    ├── data/
+    │   └── portfolio.ts      # Centralized portfolio content & links
+    ├── types/
+    │   └── portfolio.ts      # TypeScript interfaces
+    └── utils/
+        └── url.ts            # URL validation helper
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Run linter
+npm run lint
+
+# Build for production
+npm run build
+```
+
+## Contact
+
+- **Email:** [coli37245@gmail.com](mailto:coli37245@gmail.com)
+- **GitHub:** [github.com/ChetanOli18](https://github.com/ChetanOli18)
+- **Facebook:** [facebook.com/Chetbdr.oli18](https://www.facebook.com/Chetbdr.oli18)
+- **TikTok:** [@chetan__wolee18](https://www.tiktok.com/@chetan__wolee18?lang=en)
